@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>redwarf.net</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="dwarf.jpeg">
+  <style>
+    html, body { height: 100%; margin: 0; }
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: system-ui, sans-serif;
+      padding: 2rem;
+      box-sizing: border-box;
+    }
+    img { max-width: min(80vw, 320px); margin-bottom: 1.5rem; }
+    blockquote {
+      font-style: italic;
+      max-width: 600px;
+      text-align: center;
+      margin: 0;
+      white-space: pre-line;
+    }
+  </style>
+</head>
+<body>
+  <img src="dwarf.jpeg" alt="">
+  <blockquote></blockquote>
+
+  <script>
+    const quotes = [
+      'Smoke me a kipper, I’ll be back for breakfast.',
+      'Everybody’s dead, Dave.',
+      'It’s cold outside, there’s no kind of atmosphere.',
+      'Wait! Don’t shoot! I’m a complete coward!',
+      'Step up to red alert.\nSir, are you absolutely sure? It does mean changing the bulb.',
+      'Stone remembers.',
+      'Gold, glory, and a good lager.',
+      'Trust the stone, and never the man who walks softly upon it.',
+      'Iron sleeps. Stone remembers. Gold endures.',
+      'I have many grudges, and I keep them organized.'
+    ];
+    document.querySelector('blockquote').textContent =
+      quotes[Math.floor(Math.random() * quotes.length)];
+  </script>
+</body>
+</html>
